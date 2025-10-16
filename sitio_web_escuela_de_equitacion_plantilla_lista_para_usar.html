@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Escuela de Equitación — Hebe Selis</title>
+  <meta name="description" content="Clases de equitación para todas las edades y niveles. Caballos cuidados, instructores certificados y un ambiente seguro." />
+  <meta name="theme-color" content="#0a2b4d" />
+  <link rel="icon" href="logo_hebe_selis.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background-color: #f5f7fa;
+      color: #0a2b4d;
+    }
+    header {
+      background-color: #0a2b4d;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+    }
+    header img {
+      height: 60px;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(180deg, #0a2b4d 0%, #153f6b 100%);
+      color: white;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+    footer {
+      background-color: #0a2b4d;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+    .contacto {
+      text-align: center;
+      padding: 2rem;
+    }
+    .contacto a {
+      display: inline-block;
+      margin: 0.5rem;
+      color: #0a2b4d;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .contacto a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display:flex; align-items:center; gap:1rem">
+      <img src="/mnt/data/561110cd-b198-4183-b2fc-20550d475d4f.jpg" alt="Logo de Hebe Selis">
+      <h2>Escuela de Equitación Hebe Selis</h2>
+    </div>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#precios">Precios</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Aprendé a montar con seguridad y confianza</h1>
+    <p>Escuela de Equitación Hebe Selis — Clases para todas las edades en Tránsito Pesado y Escuela Diez, entrada a la derecha.</p>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <h2>Contacto</h2>
+    <p>📍 Tránsito Pesado y Escuela Diez (entrada a la derecha)</p>
+    <a href="https://www.instagram.com/esc.equitacion_hebe.selis" target="_blank">📸 Instagram</a>
+    <a href="mailto:contacto@hebeselis.com">✉️ contacto@hebeselis.com</a>
+    <a href="tel:+5491112345678">📞 +54 9 11 1234 5678</a>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Escuela de Equitación Hebe Selis. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
